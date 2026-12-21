@@ -34,7 +34,7 @@ The frontend calls three API Gateway endpoints (login, signup, upload). The 2023
 Project History
 Face2Alias was originally co-developed by Laura Negrin and Nathan Wang during their 2023 AWS internship. Laura primarily contributed to the frontend while Nathan primarily implemented the backend, with both collaborating on architecture, AWS integration, research, testing, and debugging.
 
-This repository has since been cleaned up by Laura as a portfolio project. The frontend now builds, has unit tests for its image and bounding-box logic, and no longer contains internal company references.
+In 2026 we cleaned up the frontend as a portfolio project. It now builds and has unit tests for its image and bounding-box logic.
 
 ## Current status
 
